@@ -29,3 +29,29 @@ streamlit run streamlit_app.py
 Test del motore di calcolo: `pip install pytest && pytest`
 
 ⚠️ Strumento educativo, non consulenza finanziaria. I rendimenti sono ipotesi illustrative.
+
+---
+
+# ⚽ Generatore calendari tornei
+
+Seconda app del repository: crea in pochi secondi il calendario di un torneo di calcio.
+
+```
+streamlit run tornei_app.py
+```
+
+1. **Programmazione**: squadre (l'ordine = teste di serie, oppure sorteggio), formula
+   (gironi + fase finale, girone unico, eliminazione diretta), tempi di gioco, campi con
+   caratteristiche, orari di disponibilità e uso (gironi / fasi finali).
+2. **Calendario**: incroci con orari e campi, filtri per campo/fase/squadra, grafico di
+   occupazione dei campi, export CSV e versione stampabile.
+3. **Risultati e classifiche**: inserendo i gol si aggiornano classifiche
+   (punti → scontri diretti → differenza reti → gol fatti) e tabellone.
+4. **Tabellone fasi finali**: già pronto con orari ("1ª Girone A", "Vincente QF1"…), si
+   riempie con i nomi man mano che arrivano i risultati. Bye automatici se le qualificate
+   non sono una potenza di 2, niente derby di girone al primo turno.
+5. **Salva / Carica**: file `.json` con calendario e risultati.
+
+Vincoli sempre rispettati e verificati: almeno **10 minuti di pausa** tra due partite sullo
+stesso campo e almeno 10 minuti di riposo per ogni squadra; le fasi finali partono solo
+dopo la fine delle partite da cui dipendono.
