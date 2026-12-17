@@ -1,0 +1,8 @@
+{"level": 2, "use": "office", "core": "pick course, year and activity type, then get a ready school task with title and steps; open it in Claude to build the full worksheet", "asked": "", "theme": false, "build": "word",
+ "things": ["worksheet with header band", "register book", "chalk board", "index card", "stamp with grade", "foglio protocollo lines"],
+ "ideas": [
+  {"name": "Index card", "body": "a white card with a blue top rule, amber tag for the activity type", "holds": "tag shows type, title big, steps as lines", "detail": "no logos", "own": false, "ground": "#FFFFFF #1F4E8C #E0A030 #F2F5FA, dark #10192A", "type": "default", "rows": "numbered step lines", "fit": 5, "calm": false},
+  {"name": "Protocol sheet", "body": "ruled lines of a foglio protocollo, red margin", "holds": "task title on the first line", "detail": "no handwriting", "own": false, "ground": "#FBFBF7 #2B4C7E #C0392B, dark #15171C", "type": "default", "rows": "text on ruled lines", "fit": 4, "calm": false},
+  {"name": "Grade stamp", "body": "a round amber stamp with the points 100", "holds": "stamp shows points and type", "detail": "no texture", "own": false, "ground": "#1F4E8C #E0A030 #FFFFFF, dark #0E1A30", "type": "rounded", "rows": "chips", "fit": 3, "calm": false},
+  {"name": "Calm card", "body": "white card, ink text, one blue accent", "holds": "title and steps", "detail": "no shapes", "own": false, "ground": "#FFFFFF #1C1C1E #1F4E8C, dark #1C1C1E", "type": "default", "rows": "plain lines", "fit": 4, "calm": true}
+ ]}

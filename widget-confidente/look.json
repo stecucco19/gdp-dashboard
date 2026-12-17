@@ -1,0 +1,8 @@
+{"level": 3, "use": "personal", "core": "a personal confidant on relationships: pick a theme (couple, family, friends, work, self), get one reflective question and a short lens to think about it, open a real talk in Claude", "asked": "", "theme": false, "build": "word",
+ "things": ["two chairs facing", "a lit window at night", "a journal page", "a cup of tea", "a bench in a park", "two speech bubbles"],
+ "ideas": [
+  {"name": "Two bubbles", "body": "two overlapping soft circles, terracotta and sage, the question below", "holds": "circles mark the theme, text is the question", "detail": "no faces", "own": false, "ground": "#F6F1EA #C8674A #6F8F72 #2A2420, dark #1E1A17", "type": "rounded", "rows": "theme chips", "fit": 4, "calm": false},
+  {"name": "Night window", "body": "deep blue ground, a warm amber square of light", "holds": "the square holds the theme word, question in white", "detail": "no stars", "own": false, "ground": "#1D2540 #F2B45A #FFFFFF, dark #141A2E", "type": "default", "rows": "plain", "fit": 4, "calm": false},
+  {"name": "Journal page", "body": "a cream page with one quote mark", "holds": "big quote mark leads the question", "detail": "no lines", "own": false, "ground": "#FFFFFF #3A3A3C #B5523B, dark #1C1C1E", "type": "default", "rows": "plain", "fit": 4, "calm": false},
+  {"name": "Calm card", "body": "white card, ink, one accent", "holds": "question big, lens small", "detail": "no shapes", "own": false, "ground": "#FFFFFF #1C1C1E #5E5CE6, dark #1C1C1E", "type": "default", "rows": "plain", "fit": 4, "calm": true}
+ ]}
